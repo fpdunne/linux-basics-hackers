@@ -1,14 +1,17 @@
-*.tar
-*.tar.*
-*.jar
-*.exe
-*.msi
-*.deb
-*.zip
-*.tgz
-*.log
-*.log.*
-*.sig
+# Temporary files
+*.tmp
+*.swp
+*.bak
+*~
 
-pkg/
-src/
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Environment files
+.env
+.env.*
+!.env.example
